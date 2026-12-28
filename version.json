@@ -1,0 +1,103 @@
+{
+  "codigo": 28,
+  "version": "0.10.13",
+  "notas": [
+    "Los vecinos de enfrente ya no se ven cortados: salen detrás de su barandilla",
+    "Don Pulcro ha encontrado su pantalón"
+  ],
+  "fecha": "2026-12-28",
+  "tamReal": 183211121,
+  "sha256Real": "dfcb8e299cedfe877f794ed67bca59be2f3adfb63bb41f7f5c94064151fb3d00",
+  "trozos": [
+    {
+      "archivo": "plaf-0.10.13.apk.1",
+      "tam": 50331648
+    },
+    {
+      "archivo": "plaf-0.10.13.apk.2",
+      "tam": 50331648
+    },
+    {
+      "archivo": "plaf-0.10.13.apk.3",
+      "tam": 50331648
+    },
+    {
+      "archivo": "plaf-0.10.13.apk.4",
+      "tam": 32216177
+    }
+  ],
+  "parches": [
+    {
+      "de": 27,
+      "tamDe": 175402103,
+      "archivo": "plaf-27-28.parche",
+      "tam": 19685577
+    },
+    {
+      "de": 26,
+      "tamDe": 175385279,
+      "archivo": "plaf-26-28.parche",
+      "tam": 23299208
+    },
+    {
+      "de": 25,
+      "tamDe": 175193555,
+      "archivo": "plaf-25-28.parche",
+      "tam": 28043907
+    },
+    {
+      "de": 24,
+      "tamDe": 174101747,
+      "archivo": "plaf-24-28.parche",
+      "tam": 29782365
+    },
+    {
+      "de": 23,
+      "tamDe": 173776247,
+      "archivo": "plaf-23-28.parche",
+      "tam": 31258065
+    },
+    {
+      "de": 22,
+      "tamDe": 173979703,
+      "archivo": "plaf-22-28.parche",
+      "tam": 32051194
+    },
+    {
+      "de": 21,
+      "tamDe": 173945653,
+      "archivo": "plaf-21-28.parche",
+      "tam": 32074385
+    },
+    {
+      "de": 20,
+      "tamDe": 173904081,
+      "archivo": "plaf-20-28.parche",
+      "tam": 32108170
+    },
+    {
+      "de": 19,
+      "tamDe": 173901889,
+      "archivo": "plaf-19-28.parche",
+      "tam": 32106524
+    },
+    {
+      "de": 18,
+      "tamDe": 173895181,
+      "archivo": "plaf-18-28.parche",
+      "tam": 40865735
+    },
+    {
+      "de": 17,
+      "tamDe": 172825685,
+      "archivo": "plaf-17-28.parche",
+      "tam": 41938282
+    },
+    {
+      "de": 16,
+      "tamDe": 172824369,
+      "archivo": "plaf-16-28.parche",
+      "tam": 41936662
+    }
+  ]
+}
